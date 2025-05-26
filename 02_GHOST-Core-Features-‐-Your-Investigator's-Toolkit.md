@@ -10,6 +10,8 @@ Forget Pokedexes; you're cataloging Persons of Interest!
 * **Digital Dossiers:** Track names, aliases, dates of birth, case associations, status (Open, Being Investigated, Closed, On Hold), and even CRM-style statuses for... "client engagement".
 * **Comprehensive Profiling:** Store profile pictures, notes, OSINT data, attachments, connections, and locations for each individual.
 * **Travel History Tracking:** Because knowing *where* they've been is often as important as knowing *who* they are.
+![Screenshot 2025-05-26 at 22 39 55](https://github.com/user-attachments/assets/592b2a97-d82f-4b9d-aea7-62a09bdfe0af)
+
 
 ## 🔗 Relationship Mapping: "Connecting the Dots, Red String Optional"
 
@@ -19,6 +21,8 @@ Channel your inner detective with our interactive relationship diagrams.
 * **Connection Types:** Define relationships like Family, Friend, Enemy, Associate, Employer/Employee, and more. (Yes, "Enemy" is an option, for when things get *really* interesting).
 * **Dynamic Layouts:** Choose from hierarchical, circular, or grid layouts to best visualize the chaos.
 * **Real-time Updates:** Watch the web of connections grow as you input more data.
+![Screenshot 2025-05-26 at 22 40 18](https://github.com/user-attachments/assets/8782531e-be91-4b31-b3c7-39a81e6a2ad9)
+
 
 ## 🗺️ Global Intelligence Map: "Pinning the Globe, One Lead at a Time"
 
