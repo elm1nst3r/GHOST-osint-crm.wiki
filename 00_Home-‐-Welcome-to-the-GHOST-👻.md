@@ -10,3 +10,5 @@ So, you've stumbled upon GHOST - the **Global Human Operations & Surveillance Tr
 * **Tool Tracking:** Keep your digital arsenal of OSINT tools neat and tidy, because even digital spies need to know where they left their lockpicks.
 
 Ready to leave the dark ages of spreadsheets behind? Let's get you started!
+
+![Screenshot 2025-05-26 at 22 39 34](https://github.com/user-attachments/assets/cfab43c2-bfeb-43d0-920d-212254e09e39)
