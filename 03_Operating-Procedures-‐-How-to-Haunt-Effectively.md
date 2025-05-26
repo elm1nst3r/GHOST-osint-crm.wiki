@@ -96,5 +96,8 @@ For when you need to dig deeper.
 2.  **Utilize Filters:** Search by text (in names, aliases, notes, OSINT data), categories, statuses, cases, date ranges, locations, connections (type, target, count), OSINT data types/values, and custom fields.
 3.  **Sort & Export:** Sort your results and export them to CSV or generate a report for selected individuals.
 
+<img width="1779" alt="Screenshot 2025-05-27 at 00 36 59" src="https://github.com/user-attachments/assets/e0696918-073d-480d-abff-b4cda0297ce4" />
+
+
 ---
 With these procedures, you should be well on your way to becoming a GHOST power-user. Remember, with great power comes great responsibility (and a lot of data entry).
