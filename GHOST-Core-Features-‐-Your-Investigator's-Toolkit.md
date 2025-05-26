@@ -1,0 +1,58 @@
+# 🛠️ Core Features - Your Investigator's Toolkit
+
+GHOST isn't just a pretty interface; it's packed with features designed to streamline your investigative workflow. Here's a rundown of your primary gadgets:
+
+## 🧑‍💼 People Management: "Gotta Catch 'Em All"
+
+Forget Pokedexes; you're cataloging Persons of Interest!
+
+* **Categorize with Precision:** Tag individuals as Suspects, Witnesses, Clients, Victims, Persons of Interest, or plain old 'Other'.
+* **Digital Dossiers:** Track names, aliases, dates of birth, case associations, status (Open, Being Investigated, Closed, On Hold), and even CRM-style statuses for... "client engagement".
+* **Comprehensive Profiling:** Store profile pictures, notes, OSINT data, attachments, connections, and locations for each individual.
+* **Travel History Tracking:** Because knowing *where* they've been is often as important as knowing *who* they are.
+
+## 🔗 Relationship Mapping: "Connecting the Dots, Red String Optional"
+
+Channel your inner detective with our interactive relationship diagrams.
+
+* **Visual Network Analysis:** See how your subjects are interconnected through an intuitive node-based graph.
+* **Connection Types:** Define relationships like Family, Friend, Enemy, Associate, Employer/Employee, and more. (Yes, "Enemy" is an option, for when things get *really* interesting).
+* **Dynamic Layouts:** Choose from hierarchical, circular, or grid layouts to best visualize the chaos.
+* **Real-time Updates:** Watch the web of connections grow as you input more data.
+
+## 🗺️ Global Intelligence Map: "Pinning the Globe, One Lead at a Time"
+
+Every good operative needs a world map. Ours is interactive and intelligent.
+
+* **Geocoded Locations:** Pin addresses for residences, businesses, or clandestine meeting spots.
+* **Clustered Markers:** Keeps your map from looking like a pin-cushion explosion, especially with numerous locations.
+* **Person-Location Correlation:** Quickly see which individuals are associated with specific pinned locations.
+* **Location Types:** Differentiate between primary residences, holiday homes, work locations, yacht moorings (fancy!), and more.
+
+## 🛠️ OSINT Tools & Resources Arsenal: "Your Digital Lockpicks & Crowbars"
+
+Manage your go-to OSINT websites and applications directly within GHOST.
+
+* **Tool Inventory:** Keep a categorized list of your favorite investigation tools.
+* **Quick Access:** Store URLs, descriptions, categories (Search Engines, Social Media, People Search, etc.), and usage notes.
+* **Status Tracking:** Mark tools as Active, Testing, Deprecated, or Offline.
+
+## ✅ Task Management: "Even Super Spies Have To-Do Lists"
+
+Keep your investigation on track with an integrated to-do list.
+
+* **Track Actionable Items:** Create, update, and manage tasks related to your investigations.
+* **Status & Priority:** Set statuses like Open, In Progress, On Hold, Done, etc. (Priority levels mentioned in README, but task status is what's in `Dashboard.js` and `constants.js`).
+* **Centralized Overview:** See your pending tasks right on the dashboard.
+
+## 📂 Case Management: "Juggling Investigations Like a Pro"
+
+Organize your operations into distinct cases for clarity and focus.
+
+* **Multi-Case Support:** Handle multiple ongoing investigations simultaneously without crossing the streams (unless you want to).
+* **Case-Specific Views:** Associate people, tasks, and findings to specific cases.
+* **Status Tracking:** Mark cases as Active, On Hold, or Closed.
+* **Detailed Case Information:** Store case names, descriptions, and see aggregated stats like the number of people involved and last update times.
+
+---
+This toolkit should give you a clear edge. Next up, we'll dive into the "Operating Procedures."
