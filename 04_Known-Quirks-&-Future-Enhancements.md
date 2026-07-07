@@ -2,32 +2,44 @@
 
 Even the most sophisticated GHOSTs have their little eccentricities. We believe in transparency, so here's what to watch out for and what we're tinkering with in the lab.
 
-## Current Limitations (aka "She Cannae Take Much More, Captain!")
+*(Updated for v2.8.0, July 2026.)*
 
-While GHOST is built to be a powerhouse, there are a few areas where it might start to sweat under heavy load. We're actively working on these, but for now, keep these in mind:
+## Graduated from This Page 🎓
 
-* **Map Loading:** The Global Intelligence Map might take a scenic route to load if you've pinned over 200 locations. We're teaching it to be a bit more spry.
-* **Relationship Diagrams:** Visualizing more than 80+ nodes in the relationship graph can make your browser feel like it's solving a HAL 9000 logic puzzle.
-* **Initial Data Loading:** Currently, GHOST loads a lot of data upfront, which might feel a bit like a data dump from the Matrix.
+A moment of silence for former quirks that are no longer quirks:
 
-## Recommended Operational Parameters
+* ~~"Loads all data upfront like a data dump from the Matrix"~~ — the people list now **paginates** (100 records at a time) and long lists are **virtualized** with react-window.
+* ~~"Map gets slow past 200 locations"~~ — markers are **clustered** and geocoding results are **cached in the database**.
+* ~~"User roles & permissions someday"~~ — admin/user roles, session revocation, audit logs, and a proper password policy all shipped.
+* ~~"Advanced search optimizations"~~ — results are capped and indexed; the browser no longer files for early retirement.
 
-To keep GHOST running smoother than a greased-up informant, we suggest the following:
+## Current Operational Parameters
 
-* **People Records:** Aim for under 2,000 individuals for optimal performance.
-* **Locations:** Try to keep geocoded locations under the 500 mark to prevent the map from staging a protest.
-* **Connections:** While impressive, networks exceeding 10,000 relationships might lead to your browser considering early retirement.
+GHOST is a single-operator tool, not a data warehouse. It's comfortable up to roughly:
+
+* **People:** ~5,000 records
+* **Wireless networks:** ~10,000
+* **Map locations:** ~1,000
+* **Relationship nodes:** ~500
+
+Beyond that it won't explode, but the graph view may start doing its HAL 9000 impression.
+
+## Known Quirks
+
+* **Rate limiters are in-process.** Running multiple backend replicas? Configure a shared store (Redis/pg) in `backend/middleware/rateLimiters.js`, or the limiters will each keep their own score.
+* **Geocoding uses public Nominatim.** It's rate-limited (with caching to compensate) and occasionally shrugs at creative addresses. Failures are non-fatal and tell you why.
+* **`NODE_ENV=production` + plain HTTP = eternal logout.** The Secure cookie only travels over HTTPS. See the [Quick Start](01_Quick-Start-‐-Conjuring-the-GHOST) warning.
+* **No formal migration system yet** — the schema self-creates and self-extends on startup (`CREATE TABLE IF NOT EXISTS` all the way down). A proper migration tool is tracked in [issue #48](https://github.com/elm1nst3r/GHOST-osint-crm/issues/48).
 
 ## 🔮 Future Enhancements - What's Brewing in the Lab
-*(As of May 26, 2025)*
 
-Our digital Q Branch is always buzzing. Here are some of the upgrades we're aiming for:
+Our digital Q Branch is always buzzing. On the bench:
 
-- [ ] **Pagination & Lazy Loading:** To make handling large datasets feel less like wrestling an octopus.
-- [ ] **Advanced Search Optimizations:** Making complex queries faster and more efficient.
-- [ ] **Data Import/Export Encryption:** Adding a layer of digital Kevlar to your data transfers.
-- [ ] **Enhanced Charting & Reporting:** More ways to slice, dice, and present your findings.
-- [ ] **User Roles & Permissions:** For when you need to manage a team of GHOST operatives.
+- [ ] **Transaction analytics, phase 2:** cross-venue influence leaderboards and trend analysis.
+- [ ] **Historical asset positions:** reconstruct where a moving asset was at each transaction from its holder's travel history.
+- [ ] **Bulk import** for transactions and assets.
+- [ ] **Proper database migrations** (issue #48).
+- [ ] **Data import/export encryption:** digital Kevlar for your case files.
 - [ ] **Further performance improvements** across the board.
 
 Stay tuned, agents. The GHOST is always evolving!

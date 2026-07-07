@@ -6,98 +6,74 @@ You've got GHOST fired up, the coffee is brewing, and your tinfoil hat is perfec
 
 Every good investigation starts with a case file.
 
-1.  **Navigate to "Cases":** Click on the "Cases" (Folder icon) in the sidebar.
-2.  **Create a New Case:**
-    * Click the "New Case" button.
-    * Fill in the "Case Name" (try to make it sound ominous) and an optional "Description".
-    * Hit "Create Case". Voila! Your investigation has begun.
-3.  **Viewing & Managing Cases:**
-    * The Cases screen lists all your active and past investigations.
-    * Click the arrow next to a case name to expand it and see details or associated people.
-    * You can edit case details (name, description, status: active, on_hold, closed) or delete cases if needed.
-    * Quickly add new people to a case or add existing unassigned people.
-    * Generate reports specific to a case.
+1. **Navigate to "Cases"** (Folder icon) in the sidebar.
+2. **Create a New Case:** Click "New Case", fill in the name (try to make it sound ominous) and an optional description, and hit "Create Case".
+3. **Manage:** Expand a case to see associated people, edit its status (active, on hold, closed), add people to it, or generate case-specific reports.
 
 ## 🧑‍🤝‍🧑 Adding & Linking People
 
 Your cast of characters is the heart of any investigation.
 
-1.  **Navigate to "People":** Click on "People" (Users icon) in the sidebar.
-2.  **Add a New Person:**
-    * Click "Add Person".
-    * Fill out the "Add New Person" form. This is where you input all the juicy details:
-        * First name, last name, aliases, date of birth.
-        * Assign a category (Person of Interest, Witness, etc.) and status.
-        * Link them to an existing "Case Name" or type a new one (a new case will be auto-created if it doesn't exist!).
-        * Add profile picture URLs, notes, OSINT data (emails, social media), locations, and even custom fields you've defined in settings.
-3.  **Viewing Person Details:**
-    * Click the "View Details" (Eye icon) on a person's card in the "People" list or within a case.
-    * This opens a modal with tabs for Details, Relationships, Locations, and Travel Patterns.
-4.  **Linking People (Connections):**
-    * **From the "Add/Edit Person" form:**
-        * Under the "Connections" section, select another person from the dropdown.
-        * Choose the connection type (e.g., Family, Associate) and add optional notes.
-        * Click "Add Connection".
-    * **From the "Relationships" view:** (See next section)
+1. **Navigate to "People"** (Users icon).
+2. **Add a Person:** Click "Add Person" and input the juicy details — names, aliases, date of birth, category, status, case (typing a new case name auto-creates it!), profile picture, notes, OSINT data, locations, connections, and custom fields.
+3. **View Details:** Click the eye icon on any person card. The detail modal has tabs for Details, Relationships, Locations, Travel, Transactions, Assets, and Ledger.
+
+![Person Detail](https://raw.githubusercontent.com/wiki/elm1nst3r/GHOST-osint-crm/images/person-detail.png)
+
+4. **Link People:** In the Add/Edit form under "Connections", pick another person, choose a connection type (Family, Associate, Enemy...), add a note, done.
+
+## 💸 Tracking Assets & Transactions
+
+Following the money, step by step:
+
+1. **Record what exists:** Add **Assets** (the watch, the car, the suspiciously encrypted laptop) and **Properties** (the villa "purchased" via a foundation) from their sidebar sections. Assets can take an initial holder — this seeds their custody chain.
+2. **Record what moves:** Add **Transactions** — who gave what to whom, when, where, and for how much. Giver and receiver can each be a person, a business, or an external party ("Aurora Holdings Ltd (BVI)", naturally).
+3. **Let GHOST derive the rest:** current asset holders, chains of custody, business/property ownership, per-entity ledgers, and venue statistics all fall out of the transaction log automatically.
+4. **Check the story:** open any asset's detail modal for its Chain of Custody tab, or any person's Ledger tab for their value-in/value-out summary.
+
+![Asset Detail](https://raw.githubusercontent.com/wiki/elm1nst3r/GHOST-osint-crm/images/asset-detail.png)
 
 ## 🕸️ Mapping Relationships
 
-Visualize the intricate web of connections.
-
-1.  **Navigate to "Relationships":** Click "Relationships" (Network icon) in the sidebar.
-2.  **Interacting with the Graph:**
-    * You'll see a global network of all people and their connections.
-    * Click and drag nodes to rearrange the view. Use controls to zoom/pan.
-    * Nodes are color-coded by category.
-    * Edges (lines) represent connection types and may include labels for notes or type.
-3.  **Adding Connections Directly:**
-    * Click the "Add Connection" button in the toolbar.
-    * Click on two person nodes in the graph.
-    * If two nodes are selected, click "Connect".
-    * A modal will appear to define the relationship type and add notes.
-4.  **Deleting Connections:**
-    * Click on an edge (the line between two people).
-    * A confirmation prompt will appear to delete the connection.
+1. **Navigate to "Entity Network"** (Network icon).
+2. **Explore:** Drag nodes, zoom, pan. Nodes are color-coded by category; businesses appear alongside people. Toggle between the Obsidian and Classic renderers.
+3. **Filter:** Focus on specific entity types, connection types, or switch on the venue/transaction layer to see who meets where.
 
 ## 🗺️ Using the Global Map
 
-Track your subjects across the globe.
+1. **Navigate to "Locations"** (Map icon).
+2. **Explore:** All geocoded locations from your people records, clustered and color-coded by type (Primary Residence, Work, Yacht Location — fancy!).
+3. **Layers:** Toggle wireless networks, properties, assets, and transactions on or off. Filter by location type or asset category.
+4. **Search:** Find a person by name, optionally including everyone connected to them.
 
-1.  **Navigate to "Locations":** Click "Locations" (Map icon) in the sidebar.
-2.  **Exploring the Map:**
-    * See all geocoded locations from your people records.
-    * Markers are clustered for better visibility. Click clusters to zoom in.
-    * Markers are color-coded by location type (e.g., Primary Residence, Work).
-3.  **Filtering:**
-    * Search for people by name to highlight their locations.
-    * Toggle the "Include related people" checkbox to see locations of individuals connected to your search results.
-    * Filter locations displayed by type using the legend buttons.
-4.  **Location Details:**
-    * Click on a marker to see a popup with the person's name, location type, address, and any notes.
-    * Locations are added/edited via the Person form.
+## 📡 Wireless Networks
+
+1. **Manual entry:** "Add Network" — only the SSID is required, everything else is optional.
+2. **KML import:** Export from WiGLE, click "Import KML" (5 MB default limit, tunable via `KML_MAX_BYTES`).
+3. **Associate:** Link networks to people and businesses; view everything on the map or in the detail view's mini-map.
 
 ## 🧰 Managing Your OSINT Toolkit
 
-Keep your digital toolbox organized.
-
-1.  **Navigate to "OSINT Tools":** Click "OSINT Tools" (Wrench icon) in the sidebar.
-2.  **Add a New Tool:**
-    * Click "Add Tool".
-    * Fill in the tool's name, URL, description, category, status, and any tags or notes.
-3.  **Using the Directory:**
-    * Search for tools by name, category, or tag.
-    * Click the "Visit Tool" link to open the tool's URL in a new tab.
+1. **Navigate to "OSINT Tools"** (Wrench icon).
+2. **Add tools** with name, URL, category, status, tags, and notes; search the directory and click through to your tools when duty calls.
 
 ## 🔍 Advanced Search
 
 For when you need to dig deeper.
 
-1.  **Open Advanced Search:** Click the "Advanced Search" button in the sidebar.
-2.  **Utilize Filters:** Search by text (in names, aliases, notes, OSINT data), categories, statuses, cases, date ranges, locations, connections (type, target, count), OSINT data types/values, and custom fields.
-3.  **Sort & Export:** Sort your results and export them to CSV or generate a report for selected individuals.
+1. **Open Advanced Search** from the bottom of the sidebar.
+2. **Stack filters:** free text (names, aliases, notes, OSINT data), categories, statuses, cases, date ranges, locations, connection types/counts, OSINT data types, and custom fields.
+3. **Export:** sort the results, export to CSV, or generate a report for selected individuals.
 
-<img width="1779" alt="Screenshot 2025-05-27 at 00 36 59" src="https://github.com/user-attachments/assets/e0696918-073d-480d-abff-b4cda0297ce4" />
+![Advanced Search](https://raw.githubusercontent.com/wiki/elm1nst3r/GHOST-osint-crm/images/advanced-search.png)
 
+## 📊 Reports
+
+Click "Generate Report" on the dashboard: Comprehensive, Executive Summary, Person Profile, or Entity Ledger — downloadable as markdown or Word (.docx). Perfect for briefing people who still think Excel was fine.
+
+## 🤖 Letting the Robots Do It
+
+Connect Claude (or any MCP client) to GHOST via the bundled MCP server and delegate the data entry: "add these five people and connect them to the Vermilion Imports case" is now a sentence, not an afternoon. Setup in [mcp/README.md](https://github.com/elm1nst3r/GHOST-osint-crm/blob/main/mcp/README.md).
 
 ---
-With these procedures, you should be well on your way to becoming a GHOST power-user. Remember, with great power comes great responsibility (and a lot of data entry).
+With these procedures, you should be well on your way to becoming a GHOST power-user. Remember, with great power comes great responsibility (and somewhat less data entry than before).
