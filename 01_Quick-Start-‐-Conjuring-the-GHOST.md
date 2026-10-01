@@ -24,14 +24,22 @@ Before you dive in, make sure your loadout includes:
 2. **Generate Your Secrets:**
     GHOST refuses to start without a `SESSION_SECRET` and a strong `DB_PASSWORD` — no defaults, no `changeme`, no mercy. One command sets up everything:
     ```bash
-    printf "DB_PASSWORD=$(openssl rand -base64 24)\nSESSION_SECRET=$(openssl rand -base64 32)\nDB_USER=postgres\nDB_NAME=osint_crm_db\nDB_HOST=db\nDB_PORT=5432\nNODE_ENV=development\nPORT=3001\nFRONTEND_URL=http://localhost:8080\n" > .env
+    printf "COMPOSE_PROFILES=local-db\nDB_PASSWORD=$(openssl rand -base64 24)\nSESSION_SECRET=$(openssl rand -base64 32)\nDB_USER=postgres\nDB_NAME=osint_crm_db\nDB_HOST=db\nDB_PORT=5432\nNODE_ENV=development\nPORT=3001\nFRONTEND_URL=http://localhost:8080\n" > .env
     ```
+
+    That `COMPOSE_PROFILES=local-db` bit is what summons the bundled PostgreSQL container. Leave it out and no database appears — handy if you bring your own PostgreSQL server, baffling if you don't.
 
 3. **Unleash Docker Compose:**
     ```bash
+    docker compose pull
+    docker compose up -d
+    ```
+    *(Seriously, that's it. Prebuilt images, no compiling. Grab a donut while `docker compose ps` works its way to `(healthy)`.)*
+
+    **On an ARM machine** (Apple Silicon, Raspberry Pi)? The prebuilt images are amd64-only and `pull` will complain about a missing manifest. Build from source instead — a slightly longer donut break:
+    ```bash
     docker compose up --build -d
     ```
-    *(Seriously, that's it. Docker handles the heavy lifting. Grab a donut while `docker compose ps` works its way to `(healthy)`.)*
 
     * Your GHOST Frontend materializes at `http://localhost:8080`.
     * The Backend API lurks at `http://localhost:3001`.
@@ -48,7 +56,18 @@ Before you dive in, make sure your loadout includes:
 
     ![GHOST Login](https://raw.githubusercontent.com/wiki/elm1nst3r/GHOST-osint-crm/images/login.png)
 
-    If you see the login screen, congratulations — you've successfully awakened the GHOST. The database schema creates itself on first startup (no `db:init`, no manual migrations, no database gods to appease).
+    If you see the login screen, congratulations — you've successfully awakened the GHOST. The database schema builds and upgrades itself at startup (migrations run automatically; no database gods to appease).
+
+6. **Pick a Project:**
+    After signing in, GHOST asks you to choose or create a **project**. Every record belongs to exactly one — it's the wall around an investigation.
+
+## 🔄 Updating
+
+```bash
+git pull
+docker compose pull && docker compose up -d    # or: docker compose up --build -d
+```
+GHOST shows a banner when a new release is out. It never updates itself — that stays your call. The check can be switched off in Settings → General.
 
 ## ⚠️ One Important Haunting Note (HTTPS)
 

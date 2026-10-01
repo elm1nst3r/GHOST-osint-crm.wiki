@@ -2,6 +2,13 @@
 
 GHOST isn't just a pretty interface; it's packed with features designed to streamline your investigative workflow. Here's a rundown of your primary gadgets. *(All data in these screenshots is fictional — no consultants were harmed in the making of this wiki.)*
 
+## 🗂️ Projects: "Good Walls Make Good Investigations" *(new in v2.15)*
+
+* **Hard Isolation:** A project is a wall around one investigation — its people, organisations, cases, assets, transactions, wallets and relationships stay inside it. Cases became an optional grouping *within* a project.
+* **Per-Project Roles:** Add a teammate as a **Manager** (can change the project and its members) or an **Investigator** (works the records). Non-admins see only the projects they belong to, and the server enforces it — not just the menu.
+* **Cross-Project Linking:** Off by default, opt-in per project, for when two investigations turn out to be the same investigation wearing different hats.
+* **Clean Exits:** Delete a project and everything in it in one confirmed step, or let closed projects expire automatically after a retention period you choose.
+
 ## 🧑‍💼 People Management: "Gotta Catch 'Em All"
 
 Forget Pokedexes; you're cataloging Persons of Interest!
@@ -32,6 +39,12 @@ The per-person ledger, answering the timeless question "where did all this money
 
 ![Person Ledger](https://raw.githubusercontent.com/wiki/elm1nst3r/GHOST-osint-crm/images/person-ledger.png)
 
+## 🪙 Crypto Wallets: "Follow the Money, Now With More Hexadecimal" *(new in v2.15)*
+
+* **Wallets as Entities:** Address, network, label, tags, and a link out to your block explorer or chain-analysis tool of choice.
+* **In the Ledger and the Graph:** Wallets can send and receive transactions (tx hash included) and appear in the relationship graph next to people and businesses.
+* **Honest Scope:** GHOST records the wallet and cites your sources. The actual chain analysis stays with the specialist tools.
+
 ## 🔗 Relationship Mapping: "Connecting the Dots, Red String Optional"
 
 Channel your inner detective with our interactive relationship diagrams.
@@ -39,6 +52,8 @@ Channel your inner detective with our interactive relationship diagrams.
 * **Visual Network Analysis:** See how your subjects are interconnected through an intuitive node-based graph — people *and* businesses.
 * **Connection Types:** Family, Friend, Enemy, Associate, Employer, and more. (Yes, "Enemy" is an option, for when things get *really* interesting.)
 * **Obsidian & Classic Views:** A slick dark graph view or the classic diagram, with filters, zoom, and a venue/transaction layer showing which businesses host the most activity.
+* **Layers You Can Toggle:** Relationship layers switch on and off (or solo), so the family tree doesn't drown out the money trail.
+* **Who Really Owns It:** Businesses can be owned by other businesses, and people can sit on boards — holding structures and governance ties get their own edges.
 * **Real-time Updates:** Watch the web of connections grow as you input more data.
 
 ![Entity Network](https://raw.githubusercontent.com/wiki/elm1nst3r/GHOST-osint-crm/images/entity-network.png)
@@ -90,10 +105,17 @@ Every good operative needs a world map. Ours is interactive and intelligent.
 * **Track Actionable Items:** Create, update, and manage tasks right on the dashboard.
 * **Status Flow:** Open, In Progress, On Hold, Attention/Issue, Done, Cancelled.
 
-## 🤖 API, OpenAPI & MCP: "Teach the Robots to Haunt" *(new in v2.7)*
+## 🌍 Languages & Looks: "Haunt in Your Mother Tongue"
 
-* **OpenAPI 3.1 Spec:** `GET /api/openapi.json` describes all 54 API paths, generated from the same schemas that validate requests — the docs literally cannot drift from reality.
-* **Bundled MCP Server:** `mcp/ghost-mcp.js` exposes the entire GHOST API as ~86 tools for Claude Desktop, Claude Code, or any MCP-compatible client. It even refuses to create duplicate people unless you insist. See [mcp/README.md](https://github.com/elm1nst3r/GHOST-osint-crm/blob/main/mcp/README.md).
+* **Six Languages:** English, French, German, Spanish, Chinese (Simplified) and Russian, picked in Settings → General. Translations are community-run on [Crowdin](https://crowdin.com/project/ghost-osint-crm) — volunteers welcome.
+* **Appearance:** Light, dark or follow-the-system, plus accent colour, density and surface style.
+* **Instance Branding:** Admins set the app name, logo and the default language and theme for everyone.
+
+## 🤖 API, OpenAPI & MCP: "Teach the Robots to Haunt"
+
+* **OpenAPI 3.1 Spec:** `GET /api/openapi.json` describes every endpoint — 127 operations at last count — generated from the same schemas that validate requests. Tests fail if a route sneaks in undocumented.
+* **Interactive Reference:** Open `/api/docs` on your instance while signed in to browse the API and fire real requests with your own permissions. A read-only copy for the latest release lives at [elm1nst3r.github.io/GHOST-osint-crm](https://elm1nst3r.github.io/GHOST-osint-crm/).
+* **Bundled MCP Server:** `mcp/ghost-mcp.js` exposes the GHOST API as ~100 tools for Claude Desktop, Claude Code, or any MCP-compatible client. It even refuses to create duplicate people unless you insist. See [mcp/README.md](https://github.com/elm1nst3r/GHOST-osint-crm/blob/main/mcp/README.md).
 
 ---
 This toolkit should give you a clear edge. Next up, the [Operating Procedures](03_Operating-Procedures-‐-How-to-Haunt-Effectively).

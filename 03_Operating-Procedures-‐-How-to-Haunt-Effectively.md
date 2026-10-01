@@ -2,6 +2,14 @@
 
 You've got GHOST fired up, the coffee is brewing, and your tinfoil hat is perfectly aligned. Now what? Here's a primer on using GHOST to its full potential.
 
+## 🗂️ Step Zero: Pick Your Project
+
+Everything in GHOST happens inside a project.
+
+1. **Choose or create one** on the screen that greets you after login.
+2. **Invite the team:** open the project's member list and add users as Manager or Investigator. Anyone not on the list can't see the project at all.
+3. **Wrap up:** close a project when the investigation ends. Admins can delete it — with everything inside — after typing its name to confirm.
+
 ## 📂 Starting & Managing Cases
 
 Every good investigation starts with a case file.
@@ -26,7 +34,7 @@ Your cast of characters is the heart of any investigation.
 
 Following the money, step by step:
 
-1. **Record what exists:** Add **Assets** (the watch, the car, the suspiciously encrypted laptop) and **Properties** (the villa "purchased" via a foundation) from their sidebar sections. Assets can take an initial holder — this seeds their custody chain.
+1. **Record what exists:** Add **Assets** (the watch, the car, the suspiciously encrypted laptop), **Properties** (the villa "purchased" via a foundation) and **Crypto Wallets** (the address nobody admits to owning) from their sidebar sections. Assets can take an initial holder — this seeds their custody chain.
 2. **Record what moves:** Add **Transactions** — who gave what to whom, when, where, and for how much. Giver and receiver can each be a person, a business, or an external party ("Aurora Holdings Ltd (BVI)", naturally).
 3. **Let GHOST derive the rest:** current asset holders, chains of custody, business/property ownership, per-entity ledgers, and venue statistics all fall out of the transaction log automatically.
 4. **Check the story:** open any asset's detail modal for its Chain of Custody tab, or any person's Ledger tab for their value-in/value-out summary.
@@ -72,6 +80,8 @@ For when you need to dig deeper.
 Click "Generate Report" on the dashboard: Comprehensive, Executive Summary, Person Profile, or Entity Ledger — downloadable as markdown or Word (.docx). Perfect for briefing people who still think Excel was fine.
 
 ## 🤖 Letting the Robots Do It
+
+Curious what the API can do? Open `/api/docs` on your instance while signed in and try requests straight from the browser.
 
 Connect Claude (or any MCP client) to GHOST via the bundled MCP server and delegate the data entry: "add these five people and connect them to the Vermilion Imports case" is now a sentence, not an afternoon. Setup in [mcp/README.md](https://github.com/elm1nst3r/GHOST-osint-crm/blob/main/mcp/README.md).
 
