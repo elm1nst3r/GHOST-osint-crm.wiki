@@ -5,7 +5,18 @@ GHOST isn't just a pretty interface; it's packed with features designed to strea
 ## 🗂️ Projects: "Good Walls Make Good Investigations" *(new in v2.15)*
 
 * **Hard Isolation:** A project is a wall around one investigation — its people, organisations, cases, assets, transactions, wallets and relationships stay inside it. Cases became an optional grouping *within* a project.
-* **Per-Project Roles:** Add a teammate as a **Manager** (can change the project and its members) or an **Investigator** (works the records). Non-admins see only the projects they belong to, and the server enforces it — not just the menu.
+* **Per-Project Roles:** Every teammate gets a rank *per project* — the same agent can run one operation, manage another and be a humble field investigator on a third. Non-admins see only the projects they belong to, and the server enforces it — not just the menu. See the chain of command below.
+
+### 🎖️ The Chain of Command *(Owner role new in v2.19)*
+
+| Rank | What they can do |
+|---|---|
+| **Administrator** | Runs the whole safehouse: every project, users, audit logs, export/import, system settings. Creates and deletes projects, and is the only one who can appoint or dismiss an **Owner**. |
+| **Owner** | Runs one project: everything a Manager can, plus recruit, promote, demote and dismiss **Managers**. |
+| **Manager** | Edits the project's settings (name, status, cross-project linking) and adds or removes **Investigators**. |
+| **Investigator** | Works the records — full read/write on the project's data, no say over who's on the team. |
+
+Two house rules keep the chain honest: **you can only act on people ranked below you**, and **nobody but an Administrator can change their own membership** — no self-promotions, and no quietly slipping out the back door of your own operation.
 * **Cross-Project Linking:** Off by default, opt-in per project, for when two investigations turn out to be the same investigation wearing different hats.
 * **Clean Exits:** Delete a project and everything in it in one confirmed step, or let closed projects expire automatically after a retention period you choose.
 

@@ -7,7 +7,7 @@ You've got GHOST fired up, the coffee is brewing, and your tinfoil hat is perfec
 Everything in GHOST happens inside a project.
 
 1. **Choose or create one** on the screen that greets you after login.
-2. **Invite the team:** open the project's member list and add users as Manager or Investigator. Anyone not on the list can't see the project at all.
+2. **Invite the team:** an Admin opens the project's member list and appoints an **Owner**. The Owner recruits **Managers**, and Owners or Managers bring in **Investigators**. Anyone not on the list can't see the project at all. (Who can do what: see the Chain of Command on the Core Features page.)
 3. **Wrap up:** close a project when the investigation ends. Admins can delete it — with everything inside — after typing its name to confirm.
 
 ## 📂 Starting & Managing Cases

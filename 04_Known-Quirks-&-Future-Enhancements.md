@@ -12,7 +12,7 @@ A moment of silence for former quirks that are no longer quirks:
 * ~~"Map gets slow past 200 locations"~~ — markers are **clustered** and geocoding results are **cached in the database**.
 * ~~"User roles & permissions someday"~~ — admin/user roles, session revocation, audit logs, and a proper password policy all shipped.
 * ~~"No formal migration system"~~ — schema changes are proper **Knex migrations** since v2.9, applied automatically at startup.
-* ~~"Everyone sees everything"~~ — **projects** isolate investigations, with per-project Manager and Investigator roles.
+* ~~"Everyone sees everything"~~ — **projects** isolate investigations, with per-project Owner, Manager and Investigator roles.
 * ~~"Geocoding uses public Nominatim, take it or leave it"~~ — still the default, but admins can switch to **Yandex or LocationIQ** in Settings.
 * ~~"Advanced search optimizations"~~ — results are capped and indexed; the browser no longer files for early retirement.
 
