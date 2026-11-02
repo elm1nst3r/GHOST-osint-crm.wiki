@@ -60,10 +60,29 @@ Following the money, step by step:
 2. **KML import:** Export from WiGLE, click "Import KML" (5 MB default limit, tunable via `KML_MAX_BYTES`).
 3. **Associate:** Link networks to people and businesses; view everything on the map or in the detail view's mini-map.
 
+## 📎 Filing Evidence
+
+1. **On a person:** open them, go to the **Files** tab, and drop files in (or click **Upload files**).
+2. **For the whole project:** open **Files** in the sidebar and upload there.
+3. **Look before you download:** click a file's name to preview it. Anything GHOST can't show gets a Download button instead.
+4. **Default size limit is 50 MB per file** (`FILES_MAX_BYTES`). Back up the `files_data` Docker volume along with the database; a database dump doesn't include files.
+
 ## 🧰 Managing Your OSINT Toolkit
 
-1. **Navigate to "OSINT Tools"** (Wrench icon).
-2. **Add tools** with name, URL, category, status, tags, and notes; search the directory and click through to your tools when duty calls.
+1. **Navigate to "OSINT Tools"** (Wrench icon). Two tabs: *Integrated tools* and *Generic tools*.
+2. **Add a link:** **Add Tool**, keep the type on *Link*, fill in name, URL, category and tags.
+3. **Add an integrated tool (admins):** **Add Tool** → *Integrated* → pick an integration → choose who can use it and whether everyone shares one API key or brings their own → paste the key. **Test connection** tells you if it took.
+4. **Run a search:** click **Search** on a connected tool, or open a person and use the 🔍 next to an email, domain, IP or username. Results aren't saved until you tick values and click **Add to person**.
+5. **Connect a new service:** **Add Tool** → *Integrated* → **Build a new integration**. Answer the questions, paste an example request from the service's docs, run a test, click the values you want, install. Done.
+6. **Move your setup around:** **Export** / **Import** on the Tools page, with or without configuration. Add a passphrase if you want the API keys to come along (encrypted).
+
+## 📝 Using the Scratchpad
+
+1. **Open or close it** with the corner button or `Alt+Shift+S`.
+2. **Capture:** select text anywhere in GHOST, then **Add to scratchpad** or `Alt+Shift+A`. Or just type into it.
+3. **Edit or tidy:** double-click a note to edit it; copy, delete one, or clear them all (each delete can be undone for a few seconds).
+4. **Tune it:** the gear icon sets corner, colour, idle opacity, text size, and whether to-dos and the selection button appear.
+5. **It's working memory, not a filing cabinet:** anything worth keeping belongs in a person's notes, a case, or a file.
 
 ## 🔍 Advanced Search
 

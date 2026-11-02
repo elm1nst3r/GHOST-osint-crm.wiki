@@ -104,10 +104,23 @@ Every good operative needs a world map. Ours is interactive and intelligent.
 
 ![Businesses](https://raw.githubusercontent.com/wiki/elm1nst3r/GHOST-osint-crm/images/businesses.png)
 
-## 🧰 OSINT Tools & Resources Arsenal: "Your Digital Lockpicks & Crowbars"
+## 📎 Files & Evidence: "The Evidence Locker" *(new in v2.20)*
 
-* **Tool Inventory:** Keep a categorized list of your favorite investigation tools with URLs, tags, and usage notes.
-* **Status Tracking:** Mark tools as Active, Testing, Deprecated, or Offline.
+* **Attach Anything:** Bank statements, call records, PDFs, spreadsheets, screenshots. Attach them to a person's **Files** tab, or to the project as a whole.
+* **One Locker Per Project:** The **Files** page lists every file in the project, including the ones attached to people, with whose they are.
+* **Peek Without Downloading:** PDFs, images, text, CSV (as a table) and Word `.docx` preview right in GHOST. Old Russian-style exports in Windows-1251 are decoded automatically.
+* **Chain of Custody Lite:** Every file gets a SHA-256 hash, and uploads, downloads, previews and deletions all land in the audit log.
+* **Locked Tight:** Files follow project membership and are never on a public URL. Only the uploader, project owners and managers, or an admin can delete one.
+
+## 🧰 OSINT Tools & Integrations: "Your Digital Lockpicks & Crowbars" *(integrations new in v2.21)*
+
+* **Generic Tools:** Your trusty bookmarks: name, link, category, tags, notes and status.
+* **Integrated Tools:** Tools GHOST searches with **for you**. Nine come built in: crt.sh, Wayback Machine, Gravatar, IPinfo and urlscan.io need no key; Have I Been Pwned, Hunter.io, Shodan and VirusTotal want one.
+* **Search From a Person:** Every OSINT data entry gets a 🔍 button, and **Search with tools** runs several identifiers through several tools in one go. Tick the findings you like and they're added to the person, marked *unverified*, with the tool, query and date.
+* **Badges, Badges:** Each tool shows whether it's a *Link*, *Connected*, *Needs key* or *Disabled*, and who it's shared with.
+* **Central Command:** Admins share tools with everyone or with chosen projects, decide whether users may add their own (private unless shared with their projects), and pick per tool between one shared API key or everyone bringing their own.
+* **Keys Stay Secret:** API keys are stored encrypted and never shown again, not even to admins. Export your tool list with or without configuration; keys only travel encrypted with a passphrase.
+* **Build Your Own** *(v2.22)*: The **integration builder** connects a new service without writing JSON. Paste an example request from its docs, test it live, and click the values you want. Community integrations live in the repo's [`integrations/`](https://github.com/elm1nst3r/GHOST-osint-crm/tree/main/integrations) folder; lawful sources only, no leaked-database services.
 
 ![OSINT Tools](https://raw.githubusercontent.com/wiki/elm1nst3r/GHOST-osint-crm/images/tools.png)
 
@@ -115,6 +128,16 @@ Every good operative needs a world map. Ours is interactive and intelligent.
 
 * **Track Actionable Items:** Create, update, and manage tasks right on the dashboard.
 * **Status Flow:** Open, In Progress, On Hold, Attention/Issue, Done, Cancelled.
+
+## 📝 Scratchpad: "Notes on the Back of Your Hand" *(new in v2.23)*
+
+* **Always There:** A small floating notepad in a corner of every page. It follows you across pages and projects and keeps its text when closed.
+* **Grab Anything:** Select text anywhere in GHOST and click **Add to scratchpad** (or press `Alt+Shift+A`). The note remembers where it came from, e.g. *Op Nightjar · People · Jane Doe*.
+* **Markdown Inside:** Headings, lists, tables, code and links render nicely, and `- [ ]` tick boxes can actually be ticked.
+* **Today's To-Dos:** The active project's open dashboard tasks sit at the top, ready to be ticked off.
+* **Your Desk, Your Rules:** Drag it, resize it, pick a corner, colour, text size and how see-through it is when idle. On a phone it becomes a bottom sheet.
+* **For Your Eyes Only:** Notes belong to your account alone: not shared with teammates or projects, not in the audit log or exports. Pasted images never load from the internet, so a sneaky tracking pixel can't phone home.
+* **Not Your Thing?** Switch it off in **Settings → General**.
 
 ## 🌍 Languages & Looks: "Haunt in Your Mother Tongue"
 
