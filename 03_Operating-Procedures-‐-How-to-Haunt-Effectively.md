@@ -24,7 +24,7 @@ Your cast of characters is the heart of any investigation.
 
 1. **Navigate to "People"** (Users icon).
 2. **Add a Person:** Click "Add Person" and input the juicy details — names, aliases, date of birth, category, status, case (typing a new case name auto-creates it!), profile picture, notes, OSINT data, locations, connections, and custom fields.
-3. **View Details:** Click the eye icon on any person card. The detail modal has tabs for Details, Relationships, Locations, Travel, Transactions, Assets, and Ledger.
+3. **View Details:** Click the eye icon on any person card. The detail modal has tabs for Details, Records (results saved from integrated tools), Relationships, Locations, Travel, Transactions, Assets, Ledger, and Files.
 
 ![Person Detail](https://raw.githubusercontent.com/wiki/elm1nst3r/GHOST-osint-crm/images/person-detail.png)
 

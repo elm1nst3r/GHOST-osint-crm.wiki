@@ -61,6 +61,9 @@ Before you dive in, make sure your loadout includes:
 6. **Pick a Project:**
     After signing in, GHOST asks you to choose or create a **project**. Every record belongs to exactly one — it's the wall around an investigation.
 
+7. **Summon some company (optional):**
+    An empty GHOST is a lonely GHOST. The repo ships a ready-made investigation to haunt: [`test-data/middle-earth.json`](https://github.com/elm1nst3r/GHOST-osint-crm/tree/main/test-data), a *Lord of the Rings* case file with 22 people, their relationships, locations (at the New Zealand filming spots, so the map shows real places), businesses, assets with a chain of custody, transactions, wireless networks and saved records. Create an empty project, select it, and import the file as an admin under **Settings → Import / Export**. All the screenshots in this wiki use it. Done exploring? Delete the project and Middle-earth goes back into the mist.
+
 ## 🔄 Updating
 
 ```bash
