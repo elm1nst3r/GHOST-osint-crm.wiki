@@ -36,7 +36,7 @@ Before you dive in, make sure your loadout includes:
     ```
     *(Seriously, that's it. Prebuilt images, no compiling. Grab a donut while `docker compose ps` works its way to `(healthy)`.)*
 
-    **On an ARM machine** (Apple Silicon, Raspberry Pi)? The prebuilt images are amd64-only and `pull` will complain about a missing manifest. Build from source instead — a slightly longer donut break:
+    **Rather build it yourself?** The prebuilt images run on both amd64 and ARM (Apple Silicon, Raspberry Pi), but you can always build from source — a slightly longer donut break:
     ```bash
     docker compose up --build -d
     ```

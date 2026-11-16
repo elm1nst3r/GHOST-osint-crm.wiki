@@ -43,9 +43,10 @@ Following the money, step by step:
 
 ## 🕸️ Mapping Relationships
 
-1. **Navigate to "Entity Network"** (Network icon).
-2. **Explore:** Drag nodes, zoom, pan. Nodes are color-coded by category; businesses appear alongside people. Toggle between the Obsidian and Classic renderers.
-3. **Filter:** Focus on specific entity types, connection types, or switch on the venue/transaction layer to see who meets where.
+1. **Navigate to "Entity Network"** (Network icon), or press **Show in graph** in any person, business, property, wallet or asset dialog to land right on them.
+2. **Explore:** Drag, zoom, pan. Click an entity for its details on the side; double-click to open it; right-click for everything else. Press `?` for the keyboard shortcuts.
+3. **Filter:** Use the **Show** and **Links** chips (press **only** to see just one kind), or open the filters for categories, statuses, cases and dates. GHOST remembers your choices.
+4. **Connect the dots:** Drag from one entity to another to add a relationship, or right-click → **Path from here** to find how two of them are linked.
 
 ## 🗺️ Using the Global Map
 

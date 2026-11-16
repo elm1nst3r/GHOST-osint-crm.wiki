@@ -23,9 +23,9 @@ GHOST is a small-team tool, not a data warehouse. It's comfortable up to roughly
 * **People:** ~5,000 records
 * **Wireless networks:** ~10,000
 * **Map locations:** ~1,000
-* **Relationship nodes:** ~500
+* **Graph:** ~5,000 entities (drawn in about a second; above 500 it switches to a quicker, rougher layout)
 
-Beyond that it won't explode, but the graph view may start doing its HAL 9000 impression.
+Beyond that it won't explode, but things may start doing their HAL 9000 impression.
 
 ## Known Quirks
 

@@ -58,16 +58,29 @@ The per-person ledger, answering the timeless question "where did all this money
 
 ## 🔗 Relationship Mapping: "Connecting the Dots, Red String Optional"
 
-Channel your inner detective with our interactive relationship diagrams.
+Channel your inner detective with one interactive graph of everything in the project. Since v3.2.0 it's the same graph everywhere: the **Entity Network** page, a small one on the dashboard, and one in every person, business, property, wallet and asset dialog.
 
-* **Visual Network Analysis:** See how your subjects are interconnected through an intuitive node-based graph — people *and* businesses.
+* **Everything Is a Dot:** People, businesses, properties, assets, wallets, wireless networks — and the emails, phone numbers, usernames, domains and IP addresses they leave lying around. By default an identifier only shows up when two or more entities share it, which is exactly when it gets interesting.
 * **Connection Types:** Family, Friend, Enemy, Associate, Employer, and more. (Yes, "Enemy" is an option, for when things get *really* interesting.)
-* **Obsidian & Classic Views:** A slick dark graph view or the classic diagram, with filters, zoom, and a venue/transaction layer showing which businesses host the most activity.
-* **Layers You Can Toggle:** Relationship layers switch on and off (or solo), so the family tree doesn't drown out the money trail.
-* **Who Really Owns It:** Businesses can be owned by other businesses, and people can sit on boards — holding structures and governance ties get their own edges.
-* **Real-time Updates:** Watch the web of connections grow as you input more data.
+* **Show & Links Chips:** Switch entity types and link kinds on and off, or press **only** to see just one (so the family tree doesn't drown out the money trail). GHOST remembers what you switched off.
+* **Who Really Owns It:** Businesses can be owned by other businesses, and people can sit on boards — holding structures and governance ties get their own links.
+* **Work in the Graph:** Click an entity to open its details on the side; right-click (or long-press) for a menu: open, edit, centre on it, show its neighbours, pin, hide, run a search. Drag from one dot to another to add a relationship. Ctrl+Z undoes.
+* **Shortest Path:** "Path from here", click the other end, and GHOST lights up how two entities are connected, however many links apart.
+* **Analysis Built In:** Size dots by connections, PageRank or betweenness (who bridges groups), colour clusters, fold away leaves, scrub the timeline with *as of*, and read the statistics panel.
+* **Your Layout, Saved:** Arrange things the way your brain works and save the layout, per project. Export as PNG, GraphML or JSON.
+* **Show in Graph:** Every detail dialog has a button that takes you straight to that entity, centred in the Entity Network.
+* **Keyboard Friendly:** `/` finds, `0` fits, `?` lists the rest.
+* **Big Projects Welcome:** Thousands of entities draw in about a second.
 
 ![Entity Network](https://raw.githubusercontent.com/wiki/elm1nst3r/GHOST-osint-crm/images/entity-network.png)
+
+Click someone and the details slide in on the side, with their links listed:
+
+![Entity Network — details](https://raw.githubusercontent.com/wiki/elm1nst3r/GHOST-osint-crm/images/entity-network-details.png)
+
+And how *does* a hobbit end up connected to a wizard in a tower?
+
+![Entity Network — shortest path](https://raw.githubusercontent.com/wiki/elm1nst3r/GHOST-osint-crm/images/entity-network-path.png)
 
 ## 🗺️ Global Intelligence Map: "Pinning the Globe, One Lead at a Time"
 
@@ -141,8 +154,8 @@ Every good operative needs a world map. Ours is interactive and intelligent.
 
 ## 🌍 Languages & Looks: "Haunt in Your Mother Tongue"
 
-* **Six Languages:** English, French, German, Spanish, Chinese (Simplified) and Russian, picked in Settings → General. Translations are community-run on [Crowdin](https://crowdin.com/project/ghost-osint-crm) — volunteers welcome.
-* **Appearance:** Light, dark or follow-the-system, plus accent colour, density and surface style.
+* **Languages:** English, Russian, Persian, French, German, Spanish and Chinese (Simplified), picked in Settings → General. Persian runs right to left, and the whole interface mirrors with it. Translations are community-run on [Crowdin](https://crowdin.com/project/ghost-osint-crm) — volunteers welcome.
+* **Appearance:** Light, dark or follow-the-system, colour themes (Matrix included, of course), accent colour, density and surface style. The sidebar folds down to icons when you need the room, and you can pick the page GHOST opens on.
 * **Instance Branding:** Admins set the app name, logo and the default language and theme for everyone.
 
 ## 🤖 API, OpenAPI & MCP: "Teach the Robots to Haunt"

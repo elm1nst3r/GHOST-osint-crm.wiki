@@ -7,7 +7,7 @@ So, you've stumbled upon GHOST - the **Global Human Operations & Surveillance Tr
 #### Features include:
 
 * **Organized Chaos:** Manage suspects, witnesses, victims, and everyone in between without losing your sanity (or your data in a sea of cells).
-* **Visual Connections:** Untangle complex relationships with interactive node diagrams that are way cooler than any string board.
+* **Visual Connections:** Untangle complex relationships in one interactive graph — shortest paths, clusters, saved layouts — way cooler than any string board.
 * **Global View:** Pinpoint crucial locations on a map that screams "world domination" (for legitimate investigation purposes, naturally).
 * **Follow the Money:** Track assets, properties, and every gift, sale, or "totally innocent donation" in a unified transaction ledger — chain of custody included, free of charge.
 * **Wireless Intelligence:** Catalog WiFi networks manually or import your WiGLE wardriving hauls.
