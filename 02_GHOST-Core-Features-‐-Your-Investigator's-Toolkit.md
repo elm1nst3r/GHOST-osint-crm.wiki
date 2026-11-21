@@ -20,6 +20,19 @@ Two house rules keep the chain honest: **you can only act on people ranked below
 * **Cross-Project Linking:** Off by default, opt-in per project, for when two investigations turn out to be the same investigation wearing different hats.
 * **Clean Exits:** Delete a project and everything in it in one confirmed step, or let closed projects expire automatically after a retention period you choose.
 
+## 🔎 Search Everything: "Ctrl+K Marks the Spot" *(new in v3.4)*
+
+One box, every record. Press **Ctrl/⌘+K** anywhere (or click **Search…** at the top of the sidebar, or the magnifying glass on a phone).
+
+* **It Looks Everywhere:** People (names, aliases, notes, OSINT entries, addresses, custom fields), businesses and their employees, crypto wallets, properties, assets, cases, to-dos, files (including what a photo's metadata says) and wireless networks.
+* **Forgiving:** Every word you type has to appear, but it can be the start of a word or hide inside one, in any script. Phone numbers match however they were written: `+44 20 7946 0958`, `020 7946 0958` and `(020) 7946-0958` all find each other.
+* **Tidy Results:** Grouped by type, best first, with the bit that matched highlighted.
+* **Also a Command Line:** Jump to a section, start a new person, business, wallet, property, asset or transaction, open Advanced Search or the scratchpad, or switch project. Records you opened recently wait at the top.
+* **Keyboard First:** ↑/↓ to move, Enter to open, Esc to leave. Tick **All projects** to search every project you belong to (and only those: the walls still hold).
+* **Never Out of Date:** The database keeps the search index current by itself, so records from imports, the API or MCP are findable the moment they land.
+
+![Search everything](https://raw.githubusercontent.com/wiki/elm1nst3r/GHOST-osint-crm/images/command-palette.png)
+
 ## 🧑‍💼 People Management: "Gotta Catch 'Em All"
 
 Forget Pokedexes; you're cataloging Persons of Interest!
@@ -88,7 +101,7 @@ Every good operative needs a world map. Ours is interactive and intelligent.
 
 * **Geocoded Locations:** Pin addresses for residences, businesses, or clandestine meeting spots — geocoding is automatic, cached, and rate-limit friendly.
 * **Clustered Markers:** Keeps your map from looking like a pin-cushion explosion.
-* **Layer Toggles:** Wireless networks, properties, assets, and transactions each get their own toggleable map layer.
+* **Layer Toggles:** Wireless networks, properties, assets, transactions and photo locations *(v3.4)* each get their own toggleable map layer.
 * **Person-Location Correlation:** Search a person, see their world — optionally including everyone they're connected to.
 
 ![Global Map](https://raw.githubusercontent.com/wiki/elm1nst3r/GHOST-osint-crm/images/map.png)
@@ -124,12 +137,18 @@ Every good operative needs a world map. Ours is interactive and intelligent.
 * **Peek Without Downloading:** PDFs, images, text, CSV (as a table) and Word `.docx` preview right in GHOST. Old Russian-style exports in Windows-1251 are decoded automatically.
 * **Chain of Custody Lite:** Every file gets a SHA-256 hash, and uploads, downloads, previews and deletions all land in the audit log.
 * **Locked Tight:** Files follow project membership and are never on a public URL. Only the uploader, project owners and managers, or an admin can delete one.
+* **Photos Tell Tales** *(v3.4)*: Upload a photo (JPEG, HEIC, PNG, TIFF, WebP) and GHOST reads what the camera wrote down: where (GPS, altitude, which way it faced), when (in the camera's own time zone), on what (camera, lens, software, serial numbers) and by whom (artist, copyright, title, keywords). It all shows next to the preview, even for HEIC photos your browser can't display.
+* **From Photo to Map:** **Add to (person)'s locations** pins the spot on the person; **Show on the map** flies there. The Files page filters for photos **With a location**, and the map has a **Photo locations** layer.
+* **Serial Numbers Snitch:** A camera's serial number is flagged as identifying one device, and it's searchable, so every photo from the same camera turns up together. (Metadata can be edited or stripped: treat it as a lead, not as proof.)
+
+![Photo metadata](https://raw.githubusercontent.com/wiki/elm1nst3r/GHOST-osint-crm/images/photo-metadata.png)
 
 ## 🧰 OSINT Tools & Integrations: "Your Digital Lockpicks & Crowbars" *(integrations new in v2.21)*
 
 * **Generic Tools:** Your trusty bookmarks: name, link, category, tags, notes and status.
 * **Integrated Tools:** Tools GHOST searches with **for you**. Nine come built in: crt.sh, Wayback Machine, Gravatar, IPinfo and urlscan.io need no key; Have I Been Pwned, Hunter.io, Shodan and VirusTotal want one.
 * **Search From a Person:** Every OSINT data entry gets a 🔍 button, and **Search with tools** runs several identifiers through several tools in one go. Tick the findings you like and they're added to the person, marked *unverified*, with the tool, query and date.
+* **Search the Records** *(v3.3)*: Advanced Search → **Saved records** searches every record your tools have saved, across your projects, shows the fields that matched and whose record it is. Phone numbers match however they were written.
 * **Badges, Badges:** Each tool shows whether it's a *Link*, *Connected*, *Needs key* or *Disabled*, and who it's shared with.
 * **Central Command:** Admins share tools with everyone or with chosen projects, decide whether users may add their own (private unless shared with their projects), and pick per tool between one shared API key or everyone bringing their own.
 * **Keys Stay Secret:** API keys are stored encrypted and never shown again, not even to admins. Export your tool list with or without configuration; keys only travel encrypted with a passphrase.

@@ -2,7 +2,7 @@
 
 Even the most sophisticated GHOSTs have their little eccentricities. We believe in transparency, so here's what to watch out for and what we're tinkering with in the lab.
 
-*(Updated for v2.23.0, November 2026.)*
+*(Updated for v3.4.0, November 2026.)*
 
 ## Graduated from This Page 🎓
 
@@ -15,6 +15,8 @@ A moment of silence for former quirks that are no longer quirks:
 * ~~"Everyone sees everything"~~ — **projects** isolate investigations, with per-project Owner, Manager and Investigator roles.
 * ~~"Geocoding uses public Nominatim, take it or leave it"~~ — still the default, but admins can switch to **Yandex or LocationIQ** in Settings.
 * ~~"Advanced search optimizations"~~ — results are capped and indexed; the browser no longer files for early retirement.
+* ~~"Search only knows names"~~ — **full-text search** over every record type, from Ctrl/⌘+K, phone numbers in any spelling included.
+* ~~"Prebuilt images are amd64-only"~~ — images are **multi-arch** (amd64 + arm64) since v3.0; Apple Silicon and Raspberry Pis can `docker compose pull` like everyone else.
 
 ## Current Operational Parameters
 
@@ -31,7 +33,6 @@ Beyond that it won't explode, but things may start doing their HAL 9000 impressi
 
 * **Rate limiters are in-process.** Running multiple backend replicas? Configure a shared store (Redis/pg) in `backend/middleware/rateLimiters.js`, or the limiters will each keep their own score.
 * **Public geocoders shrug sometimes.** Requests are rate-limited (with caching to compensate) and creative addresses may come back empty. Failures are non-fatal and tell you why.
-* **Prebuilt images are amd64-only.** On Apple Silicon or a Raspberry Pi, build from source with `docker compose up --build -d`.
 * **The JSON export is not a full backup.** It skips crypto wallets, relationship rows, projects, users, uploaded files and scratchpad notes, and brings integrated tools back as plain links. For a real backup, `pg_dump` the database **and** back up the `files_data` volume.
 * **Changing `SESSION_SECRET` makes stored API keys unreadable.** Integrated tools then show *Needs key* until someone re-enters it. Set `SECRETS_KEY` before adding keys if you rotate secrets.
 * **crt.sh has moods.** It can take 40+ seconds or answer with an error; try again later.

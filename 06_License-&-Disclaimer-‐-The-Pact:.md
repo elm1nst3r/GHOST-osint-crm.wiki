@@ -4,28 +4,32 @@ Herein lies the digital handshake and the part where we tell you that GHOST come
 
 ## The GHOST License Agreement
 
-This project is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
+Since v3.3.0, GHOST is **source-available** under the **[Business Source License 1.1](https://github.com/elm1nst3r/GHOST-osint-crm/blob/main/LICENSE)** (BUSL-1.1), with an Additional Use Grant that keeps most investigative work free, even inside for-profit organisations.
 
-In plain English, this means:
+In plain English:
 
-**You are free to:**
+**Free, no paperwork:**
 
-* ✅ Use GHOST for your personal investigations and sleuthing.
-* ✅ Use it for educational purposes (teach the next generation of digital detectives!).
-* ✅ Use it for research (go discover something amazing!).
-* ✅ Modify it, improve it, and make it even spookier.
-* ✅ Share your modified versions with others.
+* ✅ Independent journalists, and editorial teams at commercial newsrooms.
+* ✅ Universities, schools, students and researchers (go discover something amazing!).
+* ✅ NGOs, charities and human-rights organisations.
+* ✅ Personal and independent investigations.
+* ✅ Any organisation's **internal** investigations, such as an in-house security team.
+* ✅ Modifying it, sharing it, and kicking the tyres in a test setup, for anyone.
 
-**Under these conditions:**
+**Needs a commercial licence:**
 
-* 📝 **Attribution:** You must give appropriate credit to the original GHOST project. Don't be a ghoul; acknowledge the source!
-* 🚫 **NonCommercial:** You cannot use GHOST for commercial purposes *without explicit permission*. If you're thinking of making a buck, see below.
-* 🔄 **ShareAlike:** If you remix, transform, or build upon GHOST, you must distribute your contributions under the same license. Keep the spectral energy flowing!
+* 💼 Paid investigations for clients (consultancies, agencies, security firms doing client work).
+* 💼 Offering GHOST to others as a hosted or managed service (SaaS, subscriptions).
+* 💼 Reselling, white-labelling or rebranding GHOST, or building it into a commercial product (credit to GHOST / elm1nst3r required).
+
+**The ghost of licences future:** each version turns into the **GNU AGPLv3** four years after its release. Versions released before v3.3.0 keep their original CC BY-NC-SA 4.0 licence.
+
+This summary is a friendly translation; the [LICENSE](https://github.com/elm1nst3r/GHOST-osint-crm/blob/main/LICENSE) file is the binding pact.
 
 **Commercial Use:**
 
-Thinking of using GHOST to power your multi-million dollar private investigation empire? That's awesome! However, commercial use requires explicit permission from the author.
-For commercial licensing inquiries, please contact: `hurdles.remand_9g [at] icloud.com`
+Thinking of using GHOST to power your multi-million dollar private investigation empire? That's awesome! Get in touch for a commercial licence: `hurdles.remand_9g [at] icloud.com`
 
 ## 🙈 Disclaimer: Use GHOST Responsibly!
 

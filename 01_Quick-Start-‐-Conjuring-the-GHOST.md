@@ -24,10 +24,10 @@ Before you dive in, make sure your loadout includes:
 2. **Generate Your Secrets:**
     GHOST refuses to start without a `SESSION_SECRET` and a strong `DB_PASSWORD` — no defaults, no `changeme`, no mercy. One command sets up everything:
     ```bash
-    printf "COMPOSE_PROFILES=local-db\nDB_PASSWORD=$(openssl rand -base64 24)\nSESSION_SECRET=$(openssl rand -base64 32)\nDB_USER=postgres\nDB_NAME=osint_crm_db\nDB_HOST=db\nDB_PORT=5432\nNODE_ENV=development\nPORT=3001\nFRONTEND_URL=http://localhost:8080\n" > .env
+    printf "DB_PASSWORD=$(openssl rand -base64 24)\nSESSION_SECRET=$(openssl rand -base64 32)\nDB_USER=postgres\nDB_NAME=osint_crm_db\nDB_HOST=db\nDB_PORT=5432\nNODE_ENV=development\nPORT=3001\nFRONTEND_URL=http://localhost:8080\n" > .env
     ```
 
-    That `COMPOSE_PROFILES=local-db` bit is what summons the bundled PostgreSQL container. Leave it out and no database appears — handy if you bring your own PostgreSQL server, baffling if you don't.
+    The bundled PostgreSQL container comes along by default. Bringing your own PostgreSQL server instead? Point the `DB_*` values at it and add `COMPOSE_FILE=docker-compose.yml:docker-compose.external-db.yml` to `.env`, which keeps the bundled one in its coffin.
 
 3. **Unleash Docker Compose:**
     ```bash

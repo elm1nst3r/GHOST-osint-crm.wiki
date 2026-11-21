@@ -52,7 +52,7 @@ Following the money, step by step:
 
 1. **Navigate to "Locations"** (Map icon).
 2. **Explore:** All geocoded locations from your people records, clustered and color-coded by type (Primary Residence, Work, Yacht Location — fancy!).
-3. **Layers:** Toggle wireless networks, properties, assets, and transactions on or off. Filter by location type or asset category.
+3. **Layers:** Toggle wireless networks, properties, assets, transactions and photo locations on or off. Filter by location type or asset category. Click a photo pin to see the photo and its details.
 4. **Search:** Find a person by name, optionally including everyone connected to them.
 
 ## 📡 Wireless Networks
@@ -66,7 +66,8 @@ Following the money, step by step:
 1. **On a person:** open them, go to the **Files** tab, and drop files in (or click **Upload files**).
 2. **For the whole project:** open **Files** in the sidebar and upload there.
 3. **Look before you download:** click a file's name to preview it. Anything GHOST can't show gets a Download button instead.
-4. **Default size limit is 50 MB per file** (`FILES_MAX_BYTES`). Back up the `files_data` Docker volume along with the database; a database dump doesn't include files.
+4. **Photos:** open one to see where, when and with what it was taken. **Add to (person)'s locations** puts the spot on the person, **Show on the map** opens the map there. Tick **With a location** to list only photos that know where they were taken.
+5. **Default size limit is 50 MB per file** (`FILES_MAX_BYTES`). Back up the `files_data` Docker volume along with the database; a database dump doesn't include files.
 
 ## 🧰 Managing Your OSINT Toolkit
 
@@ -85,13 +86,24 @@ Following the money, step by step:
 4. **Tune it:** the gear icon sets corner, colour, idle opacity, text size, and whether to-dos and the selection button appear.
 5. **It's working memory, not a filing cabinet:** anything worth keeping belongs in a person's notes, a case, or a file.
 
+## 🔎 Finding Anything
+
+1. **Press Ctrl/⌘+K** (or click **Search…** at the top of the sidebar; on a phone, the magnifying glass in the top bar).
+2. **Type.** A name, a scrap of a note, a phone number in whatever format you have it, a wallet address, a camera serial. Results arrive grouped by type as you type.
+3. **Pick one** with ↑/↓ and Enter (or a click). People, businesses, wallets, assets and properties open their detail view; a case opens in Cases; a file opens its preview.
+4. **More than search:** type `new`, `map`, `advanced`, `scratchpad` or a project's name to run that instead.
+5. **Wider net:** tick **All projects** to search every project you're a member of.
+
+![Search everything](https://raw.githubusercontent.com/wiki/elm1nst3r/GHOST-osint-crm/images/command-palette.png)
+
 ## 🔍 Advanced Search
 
 For when you need to dig deeper.
 
-1. **Open Advanced Search** from the bottom of the sidebar.
+1. **Open Advanced Search** with the sliders button next to the search box at the top of the sidebar (or type `advanced` in Ctrl/⌘+K).
 2. **Stack filters:** free text (names, aliases, notes, OSINT data), categories, statuses, cases, date ranges, locations, connection types/counts, OSINT data types, and custom fields.
 3. **Export:** sort the results, export to CSV, or generate a report for selected individuals.
+4. **Saved records:** switch to the **Saved records** tab to search everything your integrated tools have saved, in this project or all of yours. Matching fields are highlighted; click the name to open the person.
 
 ![Advanced Search](https://raw.githubusercontent.com/wiki/elm1nst3r/GHOST-osint-crm/images/advanced-search.png)
 
