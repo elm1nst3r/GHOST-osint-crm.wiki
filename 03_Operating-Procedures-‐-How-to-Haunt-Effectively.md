@@ -107,6 +107,10 @@ For when you need to dig deeper.
 
 ![Advanced Search](https://raw.githubusercontent.com/wiki/elm1nst3r/GHOST-osint-crm/images/advanced-search.png)
 
+## 📦 Moving an Investigation
+
+Admins can pack a project into a JSON file under **Settings → Import / Export**: **Export <project>** for the active one, or **Export all projects**. Importing it into another project (or another GHOST) brings back the people, cases, businesses, wallets, assets, transactions, travel, wireless networks, saved records and every link between them, as new records. If a record in the file won't go in, GHOST skips just that one and tells you which and why; the rest arrives. Users, uploaded files and API keys don't travel this way (see [Known Quirks](04_Known-Quirks-&-Future-Enhancements)).
+
 ## 📊 Reports
 
 Click "Generate Report" on the dashboard: Comprehensive, Executive Summary, Person Profile, or Entity Ledger — downloadable as markdown or Word (.docx). Perfect for briefing people who still think Excel was fine.
