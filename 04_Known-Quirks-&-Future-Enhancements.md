@@ -2,7 +2,7 @@
 
 Even the most sophisticated GHOSTs have their little eccentricities. We believe in transparency, so here's what to watch out for and what we're tinkering with in the lab.
 
-*(Updated for v3.4.1, November 2026.)*
+*(Updated for v3.6.0, December 2026.)*
 
 ## Graduated from This Page 🎓
 
@@ -36,6 +36,8 @@ Beyond that it won't explode, but things may start doing their HAL 9000 impressi
 * **Rate limiters are in-process.** Running multiple backend replicas? Configure a shared store (Redis/pg) in `backend/middleware/rateLimiters.js`, or the limiters will each keep their own score.
 * **Public geocoders shrug sometimes.** Requests are rate-limited (with caching to compensate) and creative addresses may come back empty. Failures are non-fatal and tell you why.
 * **The JSON export moves investigations; it is not a full backup.** Since v3.4.1 it carries every record and every link (wallets and relationships included), but users, project members, uploaded files' contents, scratchpad notes and API keys stay out on purpose, and integrated tools come back as plain links. For a real backup, `pg_dump` the database **and** back up the `files_data` volume.
+* **Importing the same file twice creates everything twice.** Every record gets a new id and GHOST doesn't look for duplicates. Try new files in an empty project.
+* **Reports don't show link evidence yet.** It's on the person and in the graph, but not in the generated documents.
 * **Changing `SESSION_SECRET` makes stored API keys unreadable.** Integrated tools then show *Needs key* until someone re-enters it. Set `SECRETS_KEY` before adding keys if you rotate secrets.
 * **crt.sh has moods.** It can take 40+ seconds or answer with an error; try again later.
 * **`NODE_ENV=production` + plain HTTP = eternal logout.** The Secure cookie only travels over HTTPS. See the [Quick Start](01_Quick-Start-‐-Conjuring-the-GHOST) warning.

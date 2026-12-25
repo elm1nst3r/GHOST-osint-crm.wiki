@@ -28,7 +28,7 @@ Your cast of characters is the heart of any investigation.
 
 ![Person Detail](https://raw.githubusercontent.com/wiki/elm1nst3r/GHOST-osint-crm/images/person-detail.png)
 
-4. **Link People:** In the Add/Edit form under "Connections", pick another person, choose a connection type (Family, Associate, Enemy...), add a note, done.
+4. **Link People:** In the Add/Edit form under "Connections", pick another person, choose a connection type (Family, Associate, Enemy...), add a note, done. Open **Evidence, confidence and dates** to back it up with sources. *(v3.6)*
 
 ## 💸 Tracking Assets & Transactions
 
@@ -47,6 +47,7 @@ Following the money, step by step:
 2. **Explore:** Drag, zoom, pan. Click an entity for its details on the side; double-click to open it; right-click for everything else. Press `?` for the keyboard shortcuts.
 3. **Filter:** Use the **Show** and **Links** chips (press **only** to see just one kind), or open the filters for categories, statuses, cases and dates. GHOST remembers your choices.
 4. **Connect the dots:** Drag from one entity to another to add a relationship, or right-click → **Path from here** to find how two of them are linked.
+5. **Back it up** *(v3.6)*: Click a link → **Edit link** to add its evidence, confidence, status and dates.
 
 ## 🗺️ Using the Global Map
 
@@ -110,6 +111,8 @@ For when you need to dig deeper.
 ## 📦 Moving an Investigation
 
 Admins can pack a project into a JSON file under **Settings → Import / Export**: **Export <project>** for the active one, or **Export all projects**. Importing it into another project (or another GHOST) brings back the people, cases, businesses, wallets, assets, transactions, travel, wireless networks, saved records and every link between them, as new records. If a record in the file won't go in, GHOST skips just that one and tells you which and why; the rest arrives. Users, uploaded files and API keys don't travel this way (see [Known Quirks](04_Known-Quirks-&-Future-Enhancements)).
+
+Got data in another tool or a script? The [import format](https://github.com/elm1nst3r/GHOST-osint-crm/blob/main/docs/import-format.md) is documented, with an example file to start from. *(v3.6)*
 
 ## 📊 Reports
 

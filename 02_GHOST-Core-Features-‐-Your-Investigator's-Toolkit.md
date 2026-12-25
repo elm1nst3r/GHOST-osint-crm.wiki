@@ -66,6 +66,7 @@ The per-person ledger, answering the timeless question "where did all this money
 ## 🪙 Crypto Wallets: "Follow the Money, Now With More Hexadecimal" *(new in v2.15)*
 
 * **Wallets as Entities:** Address, network, label, tags, and a link out to your block explorer or chain-analysis tool of choice.
+* **Knows a Coin When It Sees One** *(v3.6)*: Paste an address and GHOST picks the network: Bitcoin, Ethereum, Monero, Litecoin, Nano and more. It speaks up when the network you chose doesn't fit.
 * **In the Ledger and the Graph:** Wallets can send and receive transactions (tx hash included) and appear in the relationship graph next to people and businesses.
 * **Honest Scope:** GHOST records the wallet and cites your sources. The actual chain analysis stays with the specialist tools.
 
@@ -76,6 +77,7 @@ Channel your inner detective with one interactive graph of everything in the pro
 * **Everything Is a Dot:** People, businesses, properties, assets, wallets, wireless networks — and the emails, phone numbers, usernames, domains and IP addresses they leave lying around. By default an identifier only shows up when two or more entities share it, which is exactly when it gets interesting.
 * **Connection Types:** Family, Friend, Enemy, Associate, Employer, and more. (Yes, "Enemy" is an option, for when things get *really* interesting.)
 * **Show & Links Chips:** Switch entity types and link kinds on and off, or press **only** to see just one (so the family tree doesn't drown out the money trail). GHOST remembers what you switched off.
+* **Says Who?** *(v3.6)*: A link can carry its receipts: how sure you are, whether it's confirmed, disputed or refuted, from when to when it held (a year is enough), and every source for *and* against it.
 * **Who Really Owns It:** Businesses can be owned by other businesses, and people can sit on boards — holding structures and governance ties get their own links.
 * **Work in the Graph:** Click an entity to open its details on the side; right-click (or long-press) for a menu: open, edit, centre on it, show its neighbours, pin, hide, run a search. Drag from one dot to another to add a relationship. Ctrl+Z undoes.
 * **Shortest Path:** "Path from here", click the other end, and GHOST lights up how two entities are connected, however many links apart.
