@@ -2,7 +2,7 @@
 
 Even the most sophisticated GHOSTs have their little eccentricities. We believe in transparency, so here's what to watch out for and what we're tinkering with in the lab.
 
-*(Updated for v3.6.0, December 2026.)*
+*(Updated for v3.7.0, December 2026.)*
 
 ## Graduated from This Page 🎓
 

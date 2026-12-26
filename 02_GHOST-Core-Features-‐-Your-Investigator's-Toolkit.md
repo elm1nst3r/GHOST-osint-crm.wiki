@@ -75,7 +75,7 @@ The per-person ledger, answering the timeless question "where did all this money
 Channel your inner detective with one interactive graph of everything in the project. Since v3.2.0 it's the same graph everywhere: the **Entity Network** page, a small one on the dashboard, and one in every person, business, property, wallet and asset dialog.
 
 * **Everything Is a Dot:** People, businesses, properties, assets, wallets, wireless networks — and the emails, phone numbers, usernames, domains and IP addresses they leave lying around. By default an identifier only shows up when two or more entities share it, which is exactly when it gets interesting.
-* **Connection Types:** Family, Friend, Enemy, Associate, Employer, and more. (Yes, "Enemy" is an option, for when things get *really* interesting.)
+* **Connection Types:** Family, Parent, Child, Spouse, Sibling *(v3.7)*, Friend, Enemy, Associate, Employer, and more. (Yes, "Enemy" is an option, for when things get *really* interesting.)
 * **Show & Links Chips:** Switch entity types and link kinds on and off, or press **only** to see just one (so the family tree doesn't drown out the money trail). GHOST remembers what you switched off.
 * **Says Who?** *(v3.6)*: A link can carry its receipts: how sure you are, whether it's confirmed, disputed or refuted, from when to when it held (a year is enough), and every source for *and* against it.
 * **Who Really Owns It:** Businesses can be owned by other businesses, and people can sit on boards — holding structures and governance ties get their own links.

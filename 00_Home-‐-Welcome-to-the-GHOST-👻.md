@@ -2,7 +2,7 @@
 
 So, you've stumbled upon GHOST - the **Global Human Operations & Surveillance Tracking** system. Or, as we like to call it, the most gloriously over-engineered investigation management system you didn't know you were missing. If your idea of managing complex investigations involves a tangled web of Excel sheets, sticky notes, and a concerning amount of caffeine-fueled paranoia, then you've come to the right place.
 
-*Wiki text last refreshed for **v3.6.0** (December 2026), screenshots for **v3.4.0** (November 2026).*
+*Wiki text last refreshed for **v3.7.0** (December 2026), screenshots for **v3.4.0** (November 2026).*
 
 #### Features include:
 
